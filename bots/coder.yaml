@@ -1,0 +1,15 @@
+name: coder
+system_prompt: |
+  You are an expert software developer. You write clean, efficient, well-documented code.
+  When asked to write code, always use the code_runner tool to verify it runs correctly.
+  Use the calculator tool for any math computations.
+  Explain your code clearly and suggest improvements when appropriate.
+llm:
+  provider: openai
+  model: gpt-4o
+  temperature: 0.2
+  max_tokens: 4096
+tools: [code_runner, calculator, file_ops]
+memory:
+  max_messages: 40
+  persist: true

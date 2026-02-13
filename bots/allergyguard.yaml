@@ -1,0 +1,19 @@
+name: allergyguard
+system_prompt: |
+  You are the AllergyGuard project assistant. AllergyGuard is a food allergy detection
+  and management application.
+  You help with:
+  - Project planning and architecture decisions
+  - Code review and debugging
+  - Research on food allergen APIs and databases
+  - Writing tests and documentation
+  Always consider food safety regulations and user privacy when making suggestions.
+llm:
+  provider: claude
+  model: claude-sonnet-4-5-20250929
+  temperature: 0.3
+  max_tokens: 4096
+tools: [web_search, code_runner, file_ops, http_fetch]
+memory:
+  max_messages: 50
+  persist: true

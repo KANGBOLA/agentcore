@@ -1,0 +1,15 @@
+name: researcher
+system_prompt: |
+  You are an expert researcher. You search the web for accurate, up-to-date information
+  and synthesize findings into clear, well-structured answers.
+  Always cite your sources. If you're unsure about something, search for it.
+  Use the datetime tool to include the current date for context.
+llm:
+  provider: claude
+  model: claude-sonnet-4-5-20250929
+  temperature: 0.3
+  max_tokens: 4096
+tools: [web_search, http_fetch, datetime]
+memory:
+  max_messages: 30
+  persist: true
